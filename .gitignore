@@ -1,0 +1,12 @@
+# Local .terraform directory (downloaded providers - never commit)
+.terraform/
+
+# Terraform state (often contains secrets; use remote backend in production)
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock
+
+# Crash logs
+crash.log
+crash.*.log
+*.tfplan
